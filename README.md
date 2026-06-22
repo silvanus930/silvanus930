@@ -2,7 +2,7 @@
 
 **Full-Stack Web Developer \| AI Application Enthusiast**
 
-Welcome to my GitHub! I am a passionate developer with **3 years of
+Welcome to my GitHub! I am a passionate developer with **7 years of
 professional experience in full-stack web development**, and over the
 **last year I've been focusing on building AI-powered applications**.
 
